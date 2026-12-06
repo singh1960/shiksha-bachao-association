@@ -34,7 +34,13 @@ a{text-decoration:none;color:inherit;}
 .languages button{border:1px solid rgba(255,255,255,.5);background:transparent;color:#fff;padding:4px 9px;border-radius:5px;cursor:pointer;margin-left:4px;}
 .languages button.active,.languages button:hover{background:#fff;color:#12355b;}
 header{background:#fff;box-shadow:0 2px 12px rgba(0,0,0,.08);position:relative;z-index:1000;}
-.header-inner{min-height:82px;display:flex;align-items:center;justify-content:space-between;gap:20px;}
+.header-inner{min-height:0;display:flex;flex-direction:column;align-items:stretch;justify-content:center;gap:10px;padding:12px 0 14px;}
+.brand{justify-content:center;}
+nav{width:100%;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 18px;}
+nav a{font-size:13px;font-weight:650;padding:7px 2px;white-space:nowrap;}
+nav>a[href="membership.html"]{padding:8px 17px;border-radius:999px;background:linear-gradient(135deg,#14758a,#12516b);color:#fff!important;box-shadow:0 3px 10px rgba(18,60,105,.16);}
+nav>a[href="membership.html"]:hover{color:#fff!important;transform:translateY(-1px);box-shadow:0 5px 14px rgba(18,60,105,.22);}
+.sba-home-mobile-menu{display:none;}
 .brand{display:flex;align-items:center;gap:14px;}
 .logo{width:58px;height:58px;border-radius:50%;background:#12355b;color:#fff;display:flex;justify-content:center;align-items:center;font-weight:bold;font-size:16px;text-align:center;}
 .brand h1{font-size:21px;color:#12355b;}
@@ -101,14 +107,15 @@ footer li{margin-bottom:7px;}
 .language-banner{position:absolute !important;inset:0;width:auto !important;height:330px !important;max-width:100% !important;margin:0 auto !important;display:block !important;object-fit:contain !important;object-position:center center !important;opacity:0;visibility:hidden;z-index:1;transition:none;}
 .language-banner.is-visible{opacity:1 !important;visibility:visible !important;z-index:2;}
 @media (max-width:700px){.homepage-image-banner img{height:150px;}}
-@media(max-width:900px){.header-inner{flex-direction:column;padding:15px 0;}nav{justify-content:center;}.cards{grid-template-columns:repeat(2,1fr);}.stats{grid-template-columns:repeat(2,1fr);}.steps{grid-template-columns:repeat(2,1fr);}.scheme-list{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr;}}
-@media(max-width:600px){.hero{padding:60px 0;}.hero h2{font-size:30px;}.hero h3{font-size:19px;}.cards,.support-grid,.scheme-list,.steps{grid-template-columns:1fr;}.stats{grid-template-columns:1fr 1fr;}.brand h1{font-size:18px;}nav{gap:9px;}nav a{font-size:12px;}}
+@media(max-width:900px){.cards{grid-template-columns:repeat(2,1fr);}.stats{grid-template-columns:repeat(2,1fr);}.steps{grid-template-columns:repeat(2,1fr);}.scheme-list{grid-template-columns:repeat(2,1fr);}.footer-grid{grid-template-columns:1fr;}}
+@media(max-width:700px){.header-inner{flex-direction:row;align-items:center;justify-content:space-between;padding:10px 0;gap:10px}.brand{justify-content:flex-start;min-width:0}.brand h1{font-size:17px}.brand p{font-size:11px}.logo{width:48px;height:48px;flex:0 0 48px}nav{width:auto;flex:0 0 auto;justify-content:flex-end;gap:0}nav>a:not([href="membership.html"]){display:none}nav>a[href="membership.html"]{font-size:12px;padding:8px 11px}.sba-home-mobile-menu{display:block;position:relative}.sba-home-mobile-menu summary{list-style:none;cursor:pointer;padding:8px 11px;border:1px solid #d8e5ec;border-radius:999px;background:#fff;color:#123c69;font-weight:700;box-shadow:0 3px 10px rgba(18,60,105,.12)}.sba-home-mobile-menu summary::-webkit-details-marker{display:none}.sba-home-mobile-menu-items{position:absolute;right:0;top:calc(100% + 8px);z-index:5000;display:none;min-width:230px;padding:12px;background:#fff;border:1px solid #d9e4eb;border-radius:14px;box-shadow:0 12px 30px rgba(13,39,66,.2)}.sba-home-mobile-menu[open] .sba-home-mobile-menu-items{display:grid;gap:7px}.sba-home-mobile-menu-items a{display:block;padding:10px 13px;border-radius:8px;background:#f2f7fa;color:#123c69;text-decoration:none;font-weight:700}.homepage-image-banner{height:220px;min-height:220px}.homepage-image-banner img.language-banner{height:220px!important;object-fit:contain!important}.home-hero-copy{display:none!important}}
+@media(max-width:600px){.hero{padding:60px 0;}.hero h2{font-size:30px;}.hero h3{font-size:19px;}.cards,.support-grid,.scheme-list,.steps{grid-template-columns:1fr;}.stats{grid-template-columns:1fr 1fr;}.section-title h2{font-size:26px}.resource-section{padding:48px 0}.mission{padding:48px 0}}
 
 /* SBA Homepage Professional Hero */
 .homepage-image-banner{position:relative;overflow:hidden;background:#0b2d4d;height:330px;min-height:330px;}
 .homepage-image-banner img.language-banner{height:330px!important;width:100%!important;max-width:100%!important;object-fit:cover!important;object-position:center!important;filter:saturate(1.03);}
 .homepage-image-banner:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(5,34,61,.72),rgba(5,34,61,.28) 52%,rgba(5,34,61,.05));pointer-events:none;}
-.home-hero-copy{position:absolute;z-index:2;inset:0;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;padding:25px;pointer-events:none;}
+.home-hero-copy{display:none!important}
 .home-hero-copy-inner{max-width:850px;text-shadow:0 2px 8px rgba(0,0,0,.42);}
 .home-hero-copy h2{font-size:clamp(30px,5vw,52px);line-height:1.18;margin:0 0 10px;font-weight:800;}
 .home-hero-copy h3{font-size:clamp(18px,2.5vw,25px);margin:0 0 10px;font-weight:600;}
@@ -136,12 +143,7 @@ footer li{margin-bottom:7px;}
 <img class="language-banner banner-mr" data-banner-lang="mr" src="banner-marathi.png" alt="शिक्षा बचाओ संगठन — मराठी बैनर" loading="eager">
 <img class="language-banner banner-hi" data-banner-lang="hi" src="banner-hindi.png" alt="शिक्षा बचाओ संगठन — हिंदी बैनर" loading="eager">
 <img class="language-banner banner-en" data-banner-lang="en" src="banner-english.png" alt="Shiksha Bachao Association — English banner" loading="eager">
-<div class="home-hero-copy"><div class="home-hero-copy-inner">
-<div class="hero-line"></div>
-<h2><span class="lang mr">शिक्षक हित • शिक्षण अधिकार • सामाजिक सुरक्षा</span><span class="lang hi active">शिक्षक हित में एक मजबूत आवाज़</span><span class="lang en">A Strong Voice for Teachers</span></h2>
-<h3><span class="lang mr">संघर्ष • जागरूकता • संघटन • समाधान</span><span class="lang hi active">संघर्ष • जागरूकता • संगठन • समाधान</span><span class="lang en">Awareness • Organization • Support • Solutions</span></h3>
-<p><span class="lang mr">शिक्षक व शिक्षकेतर कर्मचाऱ्यांच्या हक्क, कल्याण आणि सुरक्षित भविष्यासाठी सामूहिक प्रयत्न.</span><span class="lang hi active">शिक्षकों एवं शिक्षकेतर कर्मचारियों के अधिकार, कल्याण और सुरक्षित भविष्य के लिए सामूहिक प्रयास।</span><span class="lang en">A collective effort for the rights, welfare and secure future of teachers and non-teaching employees.</span></p>
-</div></div>
+
 </section>
 
 
@@ -160,7 +162,7 @@ footer li{margin-bottom:7px;}
 
 
 <section class="cta"><div class="container"><h2><span class="lang mr">आपण एकमेकांच्या सुरक्षिततेचा आधार आहोत.</span><span class="lang hi active">हम एक-दूसरे की सुरक्षा का सहारा हैं।</span><span class="lang en">We Are a Support System for One Another.</span></h2><p><span class="lang mr">शिक्षण क्षेत्रातील कर्मचाऱ्यांच्या सन्मान, कल्याण आणि सामाजिक सुरक्षेसाठी सामूहिक प्रयत्न.</span><span class="lang hi active">शिक्षा क्षेत्र के कर्मचारियों के सम्मान, कल्याण और सामाजिक सुरक्षा के लिए सामूहिक प्रयास।</span><span class="lang en">A collective effort for the dignity, welfare and social security of education-sector employees.</span></p><div class="buttons"><a class="btn btn-primary" href="membership.html"><span class="lang mr">सभासद व्हा</span><span class="lang hi active">सदस्य बनें</span><span class="lang en">Become a Member</span></a><a class="btn btn-outline" href="#contact"><span class="lang mr">संपर्क करा</span><span class="lang hi active">संपर्क करें</span><span class="lang en">Contact Us</span></a></div></div></section>
-<footer id="contact"><div class="container"><div class="footer-grid"><div><h3>SHIKSHA BACHAO ASSOCIATION</h3><p class="lang mr">शिक्षक व शिक्षकेतर कर्मचारी कल्याण व सामाजिक सुरक्षा योजना</p><p class="lang hi active">शिक्षक एवं शिक्षकेतर कर्मचारी कल्याण एवं सामाजिक सुरक्षा योजना</p><p class="lang en">Teacher & Non-Teaching Employees Welfare & Social Security Scheme</p><br><p><strong>Official Registered Name:</strong><br>Shiksha Bachao Association</p></div><div><h3><span class="lang mr">महत्त्वपूर्ण लिंक</span><span class="lang hi active">महत्त्वपूर्ण लिंक</span><span class="lang en">Important Links</span></h3><ul><li><a href="welfare-scheme.html?lang=hi" id="footerWelfareLink">कल्याण योजना / Welfare Scheme</a></li><li><a href="government-schemes.html?lang=hi">सरकारी योजनाएँ / Government Schemes</a></li><li><a href="government-updates.html">सरकारी अपडेट / Government Updates</a></li><li><a href="teacher-survey-2026.html"><span class="lang mr">सर्वेक्षण संग्रह</span><span class="lang hi active">सर्वेक्षण अभिलेख</span><span class="lang en">Survey Archive</span></a></li><li><a href="institution-survey-2026.html">संस्था सर्वेक्षण 2026 / Institution Survey 2026</a></li><li><a href="downloads-forms.html">डाउनलोड एवं फॉर्म / Downloads & Forms</a></li><li><a href="membership.html">सदस्यता / Membership</a></li><li><a href="about-us-professional.html">हमारे बारे में / About Us</a></li></ul></div><div><h3><span class="lang mr">संपर्क</span><span class="lang hi active">संपर्क</span><span class="lang en">Contact</span></h3><ul><li>Email: SAVEEDUCATIONCOMMITTEE1996@gmail.com</li><li>President: D. R. Singh</li><li>Mobile: 8369756549</li><li>Address: संघर्ष कार्यालय, क्वारी रोड, मंगतराम पेट्रोल पंप के पीछे, भांडुप, मुंबई – 400078</li></ul></div></div><div class="copyright">© <span id="year"></span> Shiksha Bachao Association. All Rights Reserved.</div></div></footer>
+<footer id="contact"><div class="container"><div class="footer-grid"><div><h3>SHIKSHA BACHAO ASSOCIATION</h3><p class="lang mr">शिक्षक व शिक्षकेतर कर्मचारी कल्याण व सामाजिक सुरक्षा योजना</p><p class="lang hi active">शिक्षक एवं शिक्षकेतर कर्मचारी कल्याण एवं सामाजिक सुरक्षा योजना</p><p class="lang en">Teacher & Non-Teaching Employees Welfare & Social Security Scheme</p><br><p><strong>Official Registered Name:</strong><br>Shiksha Bachao Association</p></div><div><h3><span class="lang mr">महत्त्वपूर्ण लिंक</span><span class="lang hi active">महत्त्वपूर्ण लिंक</span><span class="lang en">Important Links</span></h3><ul> <li><a href="government-schemes.html?lang=hi">सरकारी योजनाएँ / Government Schemes</a></li><li><a href="government-updates.html">सरकारी अपडेट / Government Updates</a></li><li><a href="teacher-survey-2026.html"><span class="lang mr">सर्वेक्षण संग्रह</span><span class="lang hi active">सर्वेक्षण अभिलेख</span><span class="lang en">Survey Archive</span></a></li>  <li><a href="membership.html">सदस्यता / Membership</a></li><li><a href="about-us-professional.html">हमारे बारे में / About Us</a></li></ul></div><div><h3><span class="lang mr">संपर्क</span><span class="lang hi active">संपर्क</span><span class="lang en">Contact</span></h3><ul><li>Email: SAVEEDUCATIONCOMMITTEE1996@gmail.com</li><li>President: D. R. Singh</li><li>Mobile: 8369756549</li><li>Address: संघर्ष कार्यालय, क्वारी रोड, मंगतराम पेट्रोल पंप के पीछे, भांडुप, मुंबई – 400078</li></ul></div></div><div class="copyright">© <span id="year"></span> Shiksha Bachao Association. All Rights Reserved.</div></div></footer>
 <script>
 (function(){window.setLanguage=function(lang){
 if(!['mr','hi','en'].includes(lang))lang='hi';
@@ -174,7 +176,7 @@ img.setAttribute('aria-hidden',visible?'false':'true');
 document.querySelectorAll('.languages button').forEach(function(btn){btn.classList.toggle('active',btn.id===lang+'Btn');});
 document.documentElement.lang=lang;
 try{localStorage.setItem('sba-language',lang);}catch(e){}
-var links=['navWelfareLink','welfareLink','footerWelfareLink'];
+var links=[];
 links.forEach(function(id){var el=document.getElementById(id);if(el)el.href='welfare-scheme.html?lang='+lang;});
 };document.getElementById('year').textContent=new Date().getFullYear();
 var queryLanguage=new URLSearchParams(window.location.search).get('lang');
