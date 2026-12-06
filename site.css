@@ -1,0 +1,13 @@
+/* Shared responsive navigation */
+.sba-member-nav{display:flex;flex-basis:100%;justify-content:flex-end;align-items:center;gap:10px;padding:8px 18px;background:transparent;border:0}
+.sba-member-nav>a,.sba-mobile-menu-items a{display:inline-flex;align-items:center;justify-content:center;padding:9px 17px;border-radius:999px;background:linear-gradient(135deg,#14758a,#12516b);color:#fff!important;text-decoration:none;font-weight:700;box-shadow:0 3px 10px rgba(18,60,105,.15);transition:transform .18s ease,box-shadow .18s ease}
+.sba-member-nav>a:hover,.sba-mobile-menu-items a:hover{transform:translateY(-1px);box-shadow:0 5px 14px rgba(18,60,105,.22)}
+.sba-member-nav a:focus-visible,.sba-mobile-menu summary:focus-visible,.sba-home-mobile-menu summary:focus-visible{outline:3px solid #e2a900;outline-offset:3px}
+.sba-mobile-menu{display:none;position:relative}
+.sba-mobile-menu summary,.sba-home-mobile-menu summary{list-style:none;cursor:pointer;padding:9px 14px;border:1px solid #d8e5ec;border-radius:999px;background:#fff;color:#123c69;font-weight:700;box-shadow:0 3px 10px rgba(18,60,105,.12)}
+.sba-mobile-menu[open] .sba-mobile-menu-items,.sba-home-mobile-menu[open] .sba-home-mobile-menu-items{position:absolute;right:0;top:calc(100% + 8px);z-index:5000;display:grid;gap:7px;min-width:240px;padding:12px;background:#fff;border:1px solid #d9e4eb;border-radius:14px;box-shadow:0 12px 30px rgba(13,39,66,.2)}
+.sba-mobile-menu-items a,.sba-home-mobile-menu-items a{display:block;padding:10px 13px;border-radius:8px;background:#f2f7fa;color:#123c69!important;text-decoration:none;font-weight:700;box-shadow:none}
+.sba-mobile-menu-items a:hover,.sba-home-mobile-menu-items a:hover{background:#e4f0f5;transform:none;box-shadow:none}
+@media(max-width:700px){.sba-member-nav{justify-content:flex-end;padding:8px 12px}.sba-member-nav>.sba-member-desktop{display:none}.sba-mobile-menu{display:block}}
+@media(max-width:900px){body.homepage .header-inner{flex-direction:row;flex-wrap:wrap;align-items:center;padding:10px 0}body.homepage .header-inner>nav{width:auto;margin-left:auto;justify-content:flex-end}body.homepage .header-inner>nav>a{display:none!important}body.homepage .sba-home-mobile-menu{display:block;position:relative}}
+@media print{.sba-member-nav,.sba-home-mobile-menu{display:none!important}}
