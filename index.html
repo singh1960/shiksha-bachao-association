@@ -176,8 +176,7 @@ img.setAttribute('aria-hidden',visible?'false':'true');
 document.querySelectorAll('.languages button').forEach(function(btn){btn.classList.toggle('active',btn.id===lang+'Btn');});
 document.documentElement.lang=lang;
 try{localStorage.setItem('sba-language',lang);}catch(e){}
-var links=[];
-links.forEach(function(id){var el=document.getElementById(id);if(el)el.href='welfare-scheme.html?lang='+lang;});
+
 };document.getElementById('year').textContent=new Date().getFullYear();
 var queryLanguage=new URLSearchParams(window.location.search).get('lang');
 var savedLanguage='hi';
