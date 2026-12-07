@@ -165,7 +165,7 @@ function setLang(lang){
  const caution=document.querySelector("#socialsecurity .appnote");if(caution){caution.querySelector("strong").textContent=t.cautionHead;caution.childNodes.forEach(n=>{if(n.nodeType===Node.TEXT_NODE&&n.textContent.trim())n.textContent=" "+t.caution})}
  const gazette=document.querySelector("#socialsecurity .meta");if(gazette)gazette.textContent=(lang==="hi"?"स्रोत: ":lang==="en"?"Source: ":"स्रोत: ")+t.gazette;
  const verify=document.querySelector("main > .box.pending");if(verify){verify.querySelector("strong").textContent=t.verifyHead;verify.childNodes.forEach(n=>{if(n.nodeType===Node.TEXT_NODE&&n.textContent.trim())n.textContent=" "+t.verifyText})}
- const memberLinks=document.querySelectorAll(".sba-member-nav a");if(memberLinks[0])memberLinks[0].textContent=t.member;if(memberLinks[1])memberLinks[1].textContent=t.home;
+ document.querySelectorAll(".sba-member-desktop,.sba-mobile-menu-items a[href=\"membership.html\"]").forEach(e=>e.textContent=t.member);const mobileHome=document.querySelector(".sba-mobile-menu-items a[href=\"index.html\"]");if(mobileHome)mobileHome.textContent=t.home;
  const menu=document.querySelector(".sba-mobile-menu summary");if(menu)menu.textContent=t.menu;
  localStorage.setItem("siteLang",lang);
 }
