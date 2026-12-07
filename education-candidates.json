@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-06T10:37:55.615947+00:00",
+  "lastChecked": "2026-12-07T11:49:33.660852+00:00",
   "status": "candidate scan",
   "keywords": [
     "education",
@@ -25,6 +25,7 @@
       "title": "Judgments Search",
       "url": "https://www.sci.gov.in/judgements/",
       "matchedKeywords": [
+        "education",
         "service"
       ],
       "checked": true
