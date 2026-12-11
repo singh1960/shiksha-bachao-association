@@ -79,3 +79,81 @@ body:not(.homepage)>.gov-hero img{
   body:not(.homepage)>header.site-header{padding:10px 14px!important}
   body:not(.homepage)>header .sba-member-nav{padding-top:7px!important}
 }
+
+
+/* Interior page spacing system — consistent header, navigation, language and title rhythm */
+body:not(.homepage){overflow-x:hidden}
+body:not(.homepage)>header+nav:not(.sba-member-nav){
+  margin:0!important;
+  padding:9px 12px!important;
+  min-height:0;
+  gap:7px 10px;
+  box-shadow:0 1px 5px rgba(18,60,105,.05);
+}
+body:not(.homepage)>header+nav:not(.sba-member-nav) a{
+  margin:2px!important;
+  padding:7px 11px!important;
+  line-height:1.35;
+}
+body:not(.homepage)>header+.language-bar,
+body:not(.homepage)>header+.langs,
+body:not(.homepage)>header+.sba-language-bar,
+body:not(.homepage)>header+div.language-bar,
+body:not(.homepage)>header+div.langs{
+  margin:0!important;
+  padding:8px 12px!important;
+  min-height:0;
+}
+body:not(.homepage) .language-bar button,
+body:not(.homepage) .langs button,
+body:not(.homepage) .sba-language-bar button{
+  padding:7px 13px!important;
+  margin:2px 3px!important;
+}
+body:not(.homepage)>.home-bar{
+  margin:0!important;
+  padding:7px 12px!important;
+}
+body:not(.homepage)>.home-bar a{padding:7px 15px!important}
+body:not(.homepage)>.hero:not(header),
+body:not(.homepage)>section.hero{
+  margin:0!important;
+  padding:clamp(22px,3.5vw,38px) 18px!important;
+}
+body:not(.homepage)>section.hero h1,
+body:not(.homepage)>section.hero h2{
+  margin:0 0 7px!important;
+  line-height:1.25;
+  font-size:clamp(26px,4vw,36px);
+}
+body:not(.homepage)>section.hero p{
+  margin:6px auto 0!important;
+  line-height:1.55;
+}
+body:not(.homepage)>main{
+  margin-top:18px!important;
+  padding-top:12px!important;
+}
+body:not(.homepage)>.container,
+body:not(.homepage)>main.container{
+  margin-top:18px!important;
+}
+body:not(.homepage)>.sba-global-page-links{
+  margin:18px auto 0!important;
+}
+body:not(.homepage)>footer,
+body:not(.homepage)>.footer{
+  margin-top:26px!important;
+}
+@media(max-width:700px){
+  body:not(.homepage)>header+nav:not(.sba-member-nav){padding:7px 8px!important}
+  body:not(.homepage)>main{margin-top:12px!important;padding:10px 12px!important}
+  body:not(.homepage)>section.hero{padding:22px 14px!important}
+  body:not(.homepage)>section.hero h1,
+  body:not(.homepage)>section.hero h2{font-size:27px}
+}
+
+/* The MEPS book page intentionally uses a full-width branded hero */
+body:not(.homepage)>header.hero{padding:34px 16px 28px!important}
+body:not(.homepage)>header.hero .sba-member-nav{padding-top:12px!important}
+@media(max-width:560px){body:not(.homepage)>header.hero{padding:26px 14px 22px!important}}
