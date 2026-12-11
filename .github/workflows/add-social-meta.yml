@@ -3,6 +3,10 @@ name: Add Open Graph and X Card Metadata
 on:
   push:
     branches: [main]
+    paths:
+      - "*.html"
+      - "**/*.html"
+      - ".github/workflows/add-social-meta.yml"
 
 permissions:
   contents: write
