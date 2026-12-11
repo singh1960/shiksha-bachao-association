@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /welfare-forms/
 
 Sitemap: https://singh1960.github.io/shiksha-bachao-association/sitemap.xml
