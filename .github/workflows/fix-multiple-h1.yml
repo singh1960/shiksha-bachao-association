@@ -3,6 +3,9 @@ name: Fix Multiple H1
 on:
   push:
     branches: [main]
+    paths:
+      - "downloads-forms.html"
+      - ".github/workflows/fix-multiple-h1.yml"
 
 permissions:
   contents: write
