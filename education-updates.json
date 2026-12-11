@@ -1,12 +1,13 @@
 {
-  "lastChecked": "2026-12-11",
+  "lastChecked": "2026-12-11T18:26:16.161324+00:00",
   "sources": [
     {
       "type": "Bombay High Court",
       "title": "Unified Search",
       "url": "https://bombayhighcourt.gov.in/bhc/front/unified-search",
-      "status": 200,
-      "reachable": true
+      "status": null,
+      "reachable": false,
+      "error": "<urlopen error [SSL: UNSAFE_LEGACY_RENEGOTIATION_DISABLED] unsafe legacy renegotiation disabled (_ssl.c:1081)>"
     },
     {
       "type": "Supreme Court of India",
@@ -26,8 +27,9 @@
       "type": "Education Department",
       "title": "School Education",
       "url": "https://education.maharashtra.gov.in/",
-      "status": 200,
-      "reachable": true
+      "status": null,
+      "reachable": false,
+      "error": "<urlopen error timed out>"
     },
     {
       "type": "eCourts",
