@@ -3,6 +3,12 @@ name: Optimize Banner Images
 on:
   push:
     branches: [main]
+    paths:
+      - "banner-hindi.png"
+      - "banner-marathi.png"
+      - "banner-english.png"
+      - ".github/workflows/optimize-banners.yml"
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -28,6 +34,12 @@ jobs:
           for name in ['banner-hindi.png', 'banner-marathi.png', 'banner-english.png']:
               p = Path(name)
               im = Image.open(p)
+
+              # Palette PNGs are already indexed; do not quantize them again.
+              if im.mode == 'P':
+                  im.save(p, format='PNG', optimize=True, compress_level=9)
+                  print(name, 'already indexed', p.stat().st_size)
+                  continue
 
               if im.mode not in ('RGB', 'RGBA'):
                   im = im.convert('RGBA')
