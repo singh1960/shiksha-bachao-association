@@ -127,6 +127,57 @@ footer li{margin-bottom:7px;}
 .card:hover .icon{transform:scale(1.06);transition:.2s}
 .section-title h2{font-weight:800}
 @media(max-width:600px){.homepage-image-banner{height:250px!important;min-height:250px}.homepage-image-banner img.language-banner{height:250px!important;width:auto!important;max-width:100%!important;object-fit:contain!important;object-position:center center!important}.home-hero-copy p{font-size:14px}.home-hero-copy h2{font-size:29px}}
+
+/* 2026-12 mobile homepage layout correction */
+@media (max-width:700px){
+  body.homepage .topbar{padding:8px 0;font-size:12px}
+  body.homepage .topbar-inner{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:7px;text-align:center}
+  body.homepage .topbar-inner>div:first-child{line-height:1.45}
+  body.homepage .languages{display:flex;flex-wrap:nowrap;justify-content:center;gap:6px}
+  body.homepage .languages button{margin:0;padding:6px 12px;font-size:13px;white-space:nowrap}
+  body.homepage header{position:relative}
+  body.homepage .header-inner{
+    display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;
+    gap:8px;padding:10px 0;min-height:0
+  }
+  body.homepage .brand{display:flex;align-items:center;justify-content:flex-start;gap:9px;min-width:0}
+  body.homepage .logo{width:44px;height:44px;flex:0 0 44px;font-size:14px}
+  body.homepage .brand h1{font-size:clamp(13px,3.8vw,16px);line-height:1.25;overflow-wrap:anywhere}
+  body.homepage .brand p{font-size:10px;line-height:1.35;margin-top:3px}
+  body.homepage .header-inner>nav{display:flex;width:auto;min-width:0;margin:0;align-items:center;justify-content:flex-end;gap:0}
+  body.homepage .header-inner>nav>a{display:none!important}
+  body.homepage .sba-home-mobile-menu{display:block;position:relative}
+  body.homepage .sba-home-mobile-menu summary{
+    display:flex;align-items:center;gap:5px;padding:9px 11px;border-radius:12px;
+    font-size:14px;line-height:1.2;white-space:nowrap
+  }
+  body.homepage .sba-home-mobile-menu-items{right:0;left:auto;min-width:min(250px,82vw)}
+  body.homepage .homepage-image-banner{
+    height:auto!important;min-height:0!important;aspect-ratio:2.7/1;
+    padding:0;background:#0b2d4d
+  }
+  body.homepage .homepage-image-banner img.language-banner{
+    position:absolute!important;inset:0;width:100%!important;height:100%!important;
+    max-width:100%!important;object-fit:contain!important;object-position:center!important
+  }
+  body.homepage .homepage-image-banner:after{display:none}
+  body.homepage .mission{padding:42px 0}
+  body.homepage .mission-box{padding:0 8px;font-size:17px;line-height:1.75}
+  body.homepage .resource-section{padding:42px 0}
+  body.homepage .section-title{margin-bottom:26px}
+  body.homepage .cards{grid-template-columns:1fr;gap:14px}
+  body.homepage .cards .card{padding:23px 18px}
+  body.homepage .cta{padding:42px 0}
+  body.homepage .cta h2{font-size:26px;line-height:1.35}
+  body.homepage .cta p{font-size:15px;line-height:1.7}
+  body.homepage footer{padding:34px 0 18px}
+  body.homepage .footer-grid{gap:22px}
+  body.homepage footer li{overflow-wrap:anywhere}
+}
+@media (min-width:701px) and (max-width:900px){
+  body.homepage .header-inner{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:16px}
+  body.homepage .header-inner>nav{width:auto;margin-left:auto;justify-content:flex-end}
+}
 </style>
 <link rel="stylesheet" href="site.css"></head>
 <body class="homepage">
