@@ -16,3 +16,66 @@
 .sba-final-banner{margin-top:0!important;background-position:center top!important}
 .sba-final-banner-title{padding-top:22px!important;padding-bottom:22px!important}
 @media(max-width:700px){.sba-final-banner{min-height:155px}.sba-final-banner-title{padding:16px 18px!important}}
+
+
+/* Unified interior-page masthead: match the homepage brand hierarchy */
+body:not(.homepage)>header:not(.hero),
+body:not(.homepage)>header.sba-site-header,
+body:not(.homepage)>header.site-header{
+  background:linear-gradient(135deg,#12355b,#1f5f8b)!important;
+  color:#fff!important;
+  text-align:center;
+  padding:12px 4%!important;
+  margin:0!important;
+  box-shadow:0 2px 12px rgba(0,0,0,.10);
+}
+body:not(.homepage)>header:not(.hero)>h1,
+body:not(.homepage)>header.sba-site-header h1,
+body:not(.homepage)>header.site-header h1{
+  margin:0!important;
+  font-size:clamp(23px,3vw,30px)!important;
+  line-height:1.25!important;
+}
+body:not(.homepage)>header:not(.hero)>p,
+body:not(.homepage)>header.sba-site-header small,
+body:not(.homepage)>header.site-header small{
+  display:block;
+  margin:4px 0 0!important;
+  line-height:1.4;
+}
+body:not(.homepage)>header .sba-member-nav{
+  justify-content:center;
+  padding:8px 0 0!important;
+}
+body:not(.homepage)>header .sba-member-nav>a{
+  background:rgba(255,255,255,.14);
+  border:1px solid rgba(255,255,255,.42);
+  box-shadow:none;
+}
+body:not(.homepage)>header .sba-mobile-menu summary{
+  background:#fff;
+  color:#123c69;
+}
+body:not(.homepage)>.sba-final-banner{
+  margin:0 auto 12px!important;
+  width:min(1150px,100%);
+}
+body:not(.homepage)>.gov-hero{
+  margin:0 auto 12px!important;
+  max-width:1150px;
+  overflow:hidden;
+}
+body:not(.homepage)>.gov-hero img{
+  display:block;
+  width:100%;
+  height:auto;
+  max-height:240px;
+  object-fit:cover;
+  object-position:center top;
+}
+@media(max-width:700px){
+  body:not(.homepage)>header:not(.hero),
+  body:not(.homepage)>header.sba-site-header,
+  body:not(.homepage)>header.site-header{padding:10px 14px!important}
+  body:not(.homepage)>header .sba-member-nav{padding-top:7px!important}
+}
