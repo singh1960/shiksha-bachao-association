@@ -11,3 +11,8 @@
 @media(max-width:700px){.sba-member-nav{justify-content:flex-end;padding:8px 12px}.sba-member-nav>.sba-member-desktop{display:none}.sba-mobile-menu{display:block}}
 @media(max-width:900px){body.homepage .header-inner{flex-direction:row;flex-wrap:wrap;align-items:center;padding:10px 0}body.homepage .header-inner>nav{width:auto;margin-left:auto;justify-content:flex-end}body.homepage .header-inner>nav>a{display:none!important}body.homepage .sba-home-mobile-menu{display:block;position:relative}}
 @media print{.sba-member-nav,.sba-home-mobile-menu{display:none!important}}
+
+/* Shared banner crop and spacing correction */
+.sba-final-banner{margin-top:0!important;background-position:center top!important}
+.sba-final-banner-title{padding-top:22px!important;padding-bottom:22px!important}
+@media(max-width:700px){.sba-final-banner{min-height:155px}.sba-final-banner-title{padding:16px 18px!important}}
