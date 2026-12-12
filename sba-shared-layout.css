@@ -5,3 +5,15 @@
 #sba-shared-header .sba-shared-links a{display:inline-block!important;margin:0!important;border:0!important}
 #sba-shared-header .sba-shared-top{width:auto!important}
 #sba-shared-banner{display:block!important}
+
+/* Explicit visibility safeguards for shared navigation */
+#sba-shared-header{display:block!important;visibility:visible!important;opacity:1!important;position:relative!important}
+#sba-shared-header .sba-shared-top{display:flex!important;visibility:visible!important}
+#sba-shared-header .sba-shared-links{display:flex;visibility:visible!important;opacity:1!important}
+#sba-shared-header .sba-shared-links a{visibility:visible!important;opacity:1!important}
+#sba-shared-header .sba-shared-menu-toggle{display:none}
+@media(max-width:760px){
+ #sba-shared-header .sba-shared-links{display:none}
+ #sba-shared-header .sba-shared-links.is-open{display:flex}
+ #sba-shared-header .sba-shared-menu-toggle{display:block}
+}
