@@ -57,3 +57,43 @@ body #sba-shared-header nav#sba-shared-links a{
  body #sba-shared-header nav#sba-shared-links{display:none!important;flex-direction:column!important;align-items:stretch!important}
  body #sba-shared-header nav#sba-shared-links.is-open{display:flex!important}
 }
+
+/* Homepage section{padding:70px 0} was adding a blank band around the shared banner.
+   Reset the shared masthead/banner geometry consistently on every page. */
+body #sba-shared-banner{
+  display:block!important;
+  position:relative!important;
+  width:100%!important;
+  max-width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:330px!important;
+  margin:0!important;
+  padding:0!important;
+  overflow:hidden!important;
+  line-height:0!important;
+  background:#0b2d4d!important;
+  border:0!important;
+  border-bottom:5px solid #e2a900!important;
+}
+body #sba-shared-banner img{
+  display:block!important;
+  position:relative!important;
+  inset:auto!important;
+  width:100%!important;
+  height:auto!important;
+  max-width:100%!important;
+  max-height:325px!important;
+  margin:0 auto!important;
+  padding:0!important;
+  object-fit:contain!important;
+  object-position:center center!important;
+}
+body #sba-shared-header{
+  margin:0!important;
+  padding:0!important;
+}
+@media(max-width:760px){
+ body #sba-shared-banner{max-height:none!important}
+ body #sba-shared-banner img{max-height:none!important;width:100%!important;height:auto!important}
+}
