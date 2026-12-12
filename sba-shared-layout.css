@@ -144,7 +144,7 @@ body.homepage>#sba-shared-banner-slot{
   position:relative;
   width:100%;
   aspect-ratio:2.8/1;
-  max-height:330px;
+  max-height:none;
   overflow:hidden;
   background:#0b2d4d;
 }
