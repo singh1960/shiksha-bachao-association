@@ -98,15 +98,17 @@ body #sba-shared-header{
  body #sba-shared-banner img{max-height:none!important;width:100%!important;height:auto!important}
 }
 
-/* Restore the original homepage banner artwork on every page.
-   Use the existing language-specific banner files without a replacement design or side gutters. */
+/* Unified banner frame: same dimensions on every page and language.
+   Preserve the complete original artwork; contain prevents cropping. */
 body #sba-shared-banner{
   display:block!important;
+  position:relative!important;
   width:100%!important;
-  max-width:none!important;
-  height:330px!important;
-  min-height:330px!important;
-  max-height:330px!important;
+  max-width:100%!important;
+  height:auto!important;
+  min-height:0!important;
+  max-height:none!important;
+  aspect-ratio:2.8/1!important;
   margin:0!important;
   padding:0!important;
   overflow:hidden!important;
@@ -121,22 +123,11 @@ body #sba-shared-banner img#sba-shared-banner-image{
   inset:0!important;
   width:100%!important;
   height:100%!important;
-  max-width:none!important;
-  max-height:none!important;
+  max-width:100%!important;
+  max-height:100%!important;
   margin:0!important;
   padding:0!important;
-  object-fit:cover!important;
+  object-fit:contain!important;
   object-position:center center!important;
 }
 body #sba-shared-banner .sba-shared-banner-title{display:none!important}
-@media(max-width:700px){
- body #sba-shared-banner{
-  height:auto!important;
-  min-height:0!important;
-  max-height:none!important;
-  aspect-ratio:2.7/1!important;
- }
- body #sba-shared-banner img#sba-shared-banner-image{
-  width:100%!important;height:100%!important;object-fit:cover!important;
- }
-}
