@@ -131,3 +131,48 @@ body #sba-shared-banner img#sba-shared-banner-image{
   object-position:center center!important;
 }
 body #sba-shared-banner .sba-shared-banner-title{display:none!important}
+
+
+/* Homepage CLS guard: reserve the shared masthead and banner space before JS runs. */
+body.homepage>#sba-shared-header-slot{
+  display:block;
+  min-height:127px;
+  width:100%;
+}
+body.homepage>#sba-shared-banner-slot{
+  display:block;
+  position:relative;
+  width:100%;
+  aspect-ratio:2.8/1;
+  max-height:330px;
+  overflow:hidden;
+  background:#0b2d4d;
+}
+body.homepage>#sba-shared-header-slot>#sba-shared-header{
+  position:relative!important;
+  width:100%;
+}
+body.homepage>#sba-shared-banner-slot>#sba-shared-banner{
+  position:absolute!important;
+  inset:0!important;
+  width:100%!important;
+  height:100%!important;
+  max-height:none!important;
+  aspect-ratio:auto!important;
+  border:0!important;
+}
+body.homepage>#sba-shared-banner-slot>#sba-shared-banner img{
+  width:100%!important;
+  height:100%!important;
+  max-height:100%!important;
+  object-fit:contain!important;
+}
+body.homepage>.topbar,
+body.homepage>header,
+body.homepage .homepage-image-banner{
+  display:none!important;
+}
+@media(max-width:760px){
+  body.homepage>#sba-shared-header-slot{min-height:93px}
+  body.homepage>#sba-shared-banner-slot{max-height:none}
+}
