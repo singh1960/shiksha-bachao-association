@@ -191,9 +191,9 @@ footer li{margin-bottom:7px;}
 <a href="education-court-orders.html"><span class="lang mr">शिक्षकांसाठी न्यायालयीन आदेश</span><span class="lang hi active">शिक्षकों के लिए न्यायिक आदेश</span><span class="lang en">Judicial Orders for Teachers</span></a>
 <a href="membership.html"><span class="lang mr">सभासद व्हा</span><span class="lang hi active">सदस्य बनें</span><span class="lang en">Become a Member</span></a></div></details></nav></div></header>
 <section class="homepage-image-banner" id="home" aria-label="Shiksha Bachao Association">
-<img class="language-banner banner-mr" data-banner-lang="mr" src="banner-marathi.png" alt="शिक्षा बचाओ संगठन — मराठी बैनर" loading="eager">
-<img class="language-banner banner-hi" data-banner-lang="hi" src="banner-hindi.png" alt="शिक्षा बचाओ संगठन — हिंदी बैनर" loading="eager">
-<img class="language-banner banner-en" data-banner-lang="en" src="banner-english.png" alt="Shiksha Bachao Association — English banner" loading="eager">
+<img class="language-banner banner-mr" data-banner-lang="mr" data-src="banner-marathi.png" alt="शिक्षा बचाओ संगठन — मराठी बैनर" loading="eager">
+<img class="language-banner banner-hi" data-banner-lang="hi" data-src="banner-hindi.png" alt="शिक्षा बचाओ संगठन — हिंदी बैनर" loading="eager">
+<img class="language-banner banner-en" data-banner-lang="en" data-src="banner-english.png" alt="Shiksha Bachao Association — English banner" loading="eager">
 
 </section>
 
@@ -221,6 +221,7 @@ document.querySelectorAll('.lang').forEach(function(el){el.classList.remove('act
 document.querySelectorAll('.lang.'+lang).forEach(function(el){el.classList.add('active');});
 document.querySelectorAll('.language-banner').forEach(function(img){
 var visible=img.getAttribute('data-banner-lang')===lang;
+if(visible&&!img.getAttribute('src'))img.setAttribute('src',img.getAttribute('data-src'));
 img.classList.toggle('is-visible',visible);
 img.setAttribute('aria-hidden',visible?'false':'true');
 });
