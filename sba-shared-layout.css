@@ -17,3 +17,43 @@
  #sba-shared-header .sba-shared-links.is-open{display:flex}
  #sba-shared-header .sba-shared-menu-toggle{display:block}
 }
+
+/* FINAL FIX: shared menu must override each legacy page's generic nav rules */
+body #sba-shared-header nav#sba-shared-links{
+ display:flex!important;
+ visibility:visible!important;
+ opacity:1!important;
+ position:static!important;
+ width:100%!important;
+ height:auto!important;
+ min-height:0!important;
+ overflow:visible!important;
+ clip:auto!important;
+ background:transparent!important;
+ color:#fff!important;
+ justify-content:center!important;
+ align-items:center!important;
+ flex-wrap:wrap!important;
+ gap:3px!important;
+ padding:0 14px 13px!important;
+ margin:0!important;
+ border:0!important;
+}
+body #sba-shared-header nav#sba-shared-links a{
+ display:inline-block!important;
+ visibility:visible!important;
+ opacity:1!important;
+ color:#fff!important;
+ background:transparent!important;
+ text-decoration:none!important;
+ padding:9px 11px!important;
+ margin:0!important;
+ border:0!important;
+ font-size:13px!important;
+ font-weight:700!important;
+ line-height:1.4!important;
+}
+@media(max-width:760px){
+ body #sba-shared-header nav#sba-shared-links{display:none!important;flex-direction:column!important;align-items:stretch!important}
+ body #sba-shared-header nav#sba-shared-links.is-open{display:flex!important}
+}
