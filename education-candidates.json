@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-23T08:55:56.552221+00:00",
+  "lastChecked": "2026-12-24T09:01:55.225806+00:00",
   "status": "candidate scan",
   "keywords": [
     "education",
@@ -27,6 +27,18 @@
       "matchedKeywords": [
         "education",
         "service"
+      ],
+      "checked": true
+    },
+    {
+      "type": "Maharashtra Government",
+      "title": "Government Resolutions",
+      "url": "https://gr.maharashtra.gov.in/",
+      "matchedKeywords": [
+        "शिक्षण",
+        "शाळा",
+        "शिक्षक",
+        "वेतन"
       ],
       "checked": true
     }
