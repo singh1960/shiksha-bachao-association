@@ -1,5 +1,5 @@
 {
-  "lastChecked": "2026-12-29T09:47:00.350361+00:00",
+  "lastChecked": "2026-12-30T09:38:19.592641+00:00",
   "status": "candidate scan",
   "keywords": [
     "education",
@@ -36,6 +36,7 @@
       "url": "https://gr.maharashtra.gov.in/",
       "matchedKeywords": [
         "शिक्षण",
+        "शाळा",
         "शिक्षक"
       ],
       "checked": true
